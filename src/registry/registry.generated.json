@@ -1,0 +1,2836 @@
+{
+  "generatedFrom": "db/app-migrations",
+  "migrations": 54,
+  "resources": [
+    {
+      "name": "app_feedback",
+      "kind": "table",
+      "module": "core",
+      "file": "20261105400100_officer_site_visits.sql"
+    },
+    {
+      "name": "application_assessments",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "application_checks",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "application_notes",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "application_stage_history",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "applications",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "assessment_answer_keys",
+      "kind": "table",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql"
+    },
+    {
+      "name": "assessment_answers",
+      "kind": "table",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql"
+    },
+    {
+      "name": "assessment_options",
+      "kind": "table",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql"
+    },
+    {
+      "name": "assessment_questions",
+      "kind": "table",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql"
+    },
+    {
+      "name": "assessment_submissions",
+      "kind": "table",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql"
+    },
+    {
+      "name": "assessments",
+      "kind": "table",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql"
+    },
+    {
+      "name": "asset_assignments",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "asset_maintenance",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "assets",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "attendance",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "attendance_breaks",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "attendance_corrections",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "attendance_register",
+      "kind": "view",
+      "module": "workforce",
+      "file": "20261104100100_workforce_onboarding_attendance_scheduling.sql"
+    },
+    {
+      "name": "billable_items",
+      "kind": "table",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql"
+    },
+    {
+      "name": "billing_contracts",
+      "kind": "table",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql"
+    },
+    {
+      "name": "billing_rates",
+      "kind": "table",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql"
+    },
+    {
+      "name": "branches",
+      "kind": "table",
+      "module": "settings",
+      "file": "20261103000000_shared_identity_foundation.sql"
+    },
+    {
+      "name": "buildings",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103000200_operations_clients_sites.sql"
+    },
+    {
+      "name": "candidates",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "checkpoint_scans",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql"
+    },
+    {
+      "name": "checkpoint_tasks",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261104200100_operations_areas_tasks_fleet.sql"
+    },
+    {
+      "name": "checkpoint_visits",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105800100_checkpoint_links.sql"
+    },
+    {
+      "name": "checkpoints",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql"
+    },
+    {
+      "name": "client_contacts",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103000200_operations_clients_sites.sql"
+    },
+    {
+      "name": "client_portal_users",
+      "kind": "table",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql"
+    },
+    {
+      "name": "clients",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103000200_operations_clients_sites.sql"
+    },
+    {
+      "name": "contracts",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "departments",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "designations",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "driver_coaching",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "driver_events",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "driver_safety_scores",
+      "kind": "view",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "drivers",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "duty_status_logs",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "employee_allowances",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261104100100_workforce_onboarding_attendance_scheduling.sql"
+    },
+    {
+      "name": "employee_availability",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "employee_certifications",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "employee_compensation",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261104100100_workforce_onboarding_attendance_scheduling.sql"
+    },
+    {
+      "name": "employee_documents",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "employee_sites",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261104100100_workforce_onboarding_attendance_scheduling.sql"
+    },
+    {
+      "name": "employees",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "facility_alerts",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "fleet_alerts",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "fleet_fuel_efficiency",
+      "kind": "view",
+      "module": "operations",
+      "file": "20261104200100_operations_areas_tasks_fleet.sql"
+    },
+    {
+      "name": "fleet_maintenance_forecast",
+      "kind": "view",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "fleet_routes",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261104200100_operations_areas_tasks_fleet.sql"
+    },
+    {
+      "name": "fleet_settings",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "fleet_vehicle_costs",
+      "kind": "view",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "floors",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103000200_operations_clients_sites.sql"
+    },
+    {
+      "name": "fuel_logs",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "gps_locations",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "guard_tours",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql"
+    },
+    {
+      "name": "incident_attachments",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql"
+    },
+    {
+      "name": "incident_counters",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql"
+    },
+    {
+      "name": "incident_dispatches",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql"
+    },
+    {
+      "name": "incident_events",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql"
+    },
+    {
+      "name": "incident_reporters",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql"
+    },
+    {
+      "name": "incidents",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql"
+    },
+    {
+      "name": "inspection_results",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql"
+    },
+    {
+      "name": "inspection_template_items",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql"
+    },
+    {
+      "name": "inspection_templates",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql"
+    },
+    {
+      "name": "inspections",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql"
+    },
+    {
+      "name": "interview_interviewers",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "interview_scorecards",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "interviews",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "inventory_items",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "inventory_locations",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "inventory_stock",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "invoice_counters",
+      "kind": "table",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql"
+    },
+    {
+      "name": "invoice_lines",
+      "kind": "table",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql"
+    },
+    {
+      "name": "invoice_payments",
+      "kind": "table",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql"
+    },
+    {
+      "name": "invoices",
+      "kind": "table",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql"
+    },
+    {
+      "name": "invoicing_settings",
+      "kind": "table",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql"
+    },
+    {
+      "name": "job_openings",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "learning_certificates",
+      "kind": "table",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql"
+    },
+    {
+      "name": "learning_courses",
+      "kind": "table",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql"
+    },
+    {
+      "name": "learning_enrollments",
+      "kind": "table",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql"
+    },
+    {
+      "name": "learning_lesson_progress",
+      "kind": "table",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql"
+    },
+    {
+      "name": "learning_lessons",
+      "kind": "table",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql"
+    },
+    {
+      "name": "learning_rules",
+      "kind": "table",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql"
+    },
+    {
+      "name": "leave_approvals",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "leave_balances",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "leave_requests",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "leave_types",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "license_types",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261104100100_workforce_onboarding_attendance_scheduling.sql"
+    },
+    {
+      "name": "maintenance_records",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "maintenance_schedules",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "notification_preferences",
+      "kind": "table",
+      "module": "notifications",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql"
+    },
+    {
+      "name": "notifications",
+      "kind": "table",
+      "module": "notifications",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql"
+    },
+    {
+      "name": "offers",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "officer_assignments",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103200100_operations_security_admin.sql"
+    },
+    {
+      "name": "operational_areas",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261104200100_operations_areas_tasks_fleet.sql"
+    },
+    {
+      "name": "operations_audit_log",
+      "kind": "table",
+      "module": "core",
+      "file": "20261103000100_operations_foundation.sql"
+    },
+    {
+      "name": "organizations",
+      "kind": "table",
+      "module": "core",
+      "file": "20261103000000_shared_identity_foundation.sql"
+    },
+    {
+      "name": "patrol_routes",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql"
+    },
+    {
+      "name": "patrol_sessions",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql"
+    },
+    {
+      "name": "payroll_overtime_rules",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261108000400_payroll_us_overtime.sql"
+    },
+    {
+      "name": "payroll_records",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "payroll_runs",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "permissions",
+      "kind": "table",
+      "module": "core",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql"
+    },
+    {
+      "name": "profiles",
+      "kind": "table",
+      "module": "core",
+      "file": "20261103000000_shared_identity_foundation.sql"
+    },
+    {
+      "name": "qr_codes",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql"
+    },
+    {
+      "name": "recruitment_application_scores",
+      "kind": "view",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql"
+    },
+    {
+      "name": "recruitment_eeo",
+      "kind": "table",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql"
+    },
+    {
+      "name": "role_permissions",
+      "kind": "table",
+      "module": "core",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql"
+    },
+    {
+      "name": "roles",
+      "kind": "table",
+      "module": "core",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql"
+    },
+    {
+      "name": "roster_bans",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261110200100_roster_rules_checks.sql"
+    },
+    {
+      "name": "roster_overrides",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261110200100_roster_rules_checks.sql"
+    },
+    {
+      "name": "roster_rules",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261110200100_roster_rules_checks.sql"
+    },
+    {
+      "name": "route_checkpoints",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql"
+    },
+    {
+      "name": "schedule_change_history",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "schedule_publications",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "security_alerts",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql"
+    },
+    {
+      "name": "security_officers",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103200100_operations_security_admin.sql"
+    },
+    {
+      "name": "security_post_coverage",
+      "kind": "view",
+      "module": "operations",
+      "file": "20261103200100_operations_security_admin.sql"
+    },
+    {
+      "name": "security_posts",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103200100_operations_security_admin.sql"
+    },
+    {
+      "name": "shift_assignments",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "shift_templates",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "shift_windows",
+      "kind": "view",
+      "module": "workforce",
+      "file": "20261104100100_workforce_onboarding_attendance_scheduling.sql"
+    },
+    {
+      "name": "shifts",
+      "kind": "table",
+      "module": "workforce",
+      "file": "20261103100100_workforce_schema.sql"
+    },
+    {
+      "name": "site_checkin_codes",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105400100_officer_site_visits.sql"
+    },
+    {
+      "name": "site_contacts",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103000200_operations_clients_sites.sql"
+    },
+    {
+      "name": "site_documents",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103000200_operations_clients_sites.sql"
+    },
+    {
+      "name": "site_operating_hours",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261104400100_site_setup_wizard.sql"
+    },
+    {
+      "name": "site_owners",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261104400100_site_setup_wizard.sql"
+    },
+    {
+      "name": "site_security_config",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103200100_operations_security_admin.sql"
+    },
+    {
+      "name": "site_visits",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105400100_officer_site_visits.sql"
+    },
+    {
+      "name": "sites",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103000200_operations_clients_sites.sql"
+    },
+    {
+      "name": "sla_policies",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql"
+    },
+    {
+      "name": "stock_movements",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "task_completions",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261104200100_operations_areas_tasks_fleet.sql"
+    },
+    {
+      "name": "tenants",
+      "kind": "table",
+      "module": "core",
+      "file": "20261103000000_shared_identity_foundation.sql"
+    },
+    {
+      "name": "themes",
+      "kind": "table",
+      "module": "settings",
+      "file": "20261104500100_settings_companies_locations_themes.sql"
+    },
+    {
+      "name": "trips",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "user_roles",
+      "kind": "table",
+      "module": "core",
+      "file": "20261103000000_shared_identity_foundation.sql"
+    },
+    {
+      "name": "vehicle_assignments",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "vehicle_documents",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "vehicle_idle_daily",
+      "kind": "view",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "vehicle_inspections",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "vehicle_latest_location",
+      "kind": "view",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "vehicle_latest_telemetry",
+      "kind": "view",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "vehicle_lifecycle",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "vehicle_telemetry",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql"
+    },
+    {
+      "name": "vehicles",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql"
+    },
+    {
+      "name": "vendor_documents",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "vendors",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql"
+    },
+    {
+      "name": "work_order_assignments",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql"
+    },
+    {
+      "name": "work_order_attachments",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql"
+    },
+    {
+      "name": "work_order_comments",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql"
+    },
+    {
+      "name": "work_order_counters",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql"
+    },
+    {
+      "name": "work_orders",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql"
+    },
+    {
+      "name": "zones",
+      "kind": "table",
+      "module": "operations",
+      "file": "20261103000200_operations_clients_sites.sql"
+    }
+  ],
+  "functions": [
+    {
+      "name": "add_incident_note",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_incident uuid, p_note text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "analytics_check_range",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_from date, p_to date",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_dispatch",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_from date, p_to date, p_site uuid default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_fleet",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_from date, p_to date",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_fleet_insights",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "p_from date, p_to date",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_incidents",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_from date, p_to date, p_site uuid default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_maintenance",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_from date, p_to date",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_patrols",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_from date, p_to date, p_site uuid default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_site_performance",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_from date, p_to date",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_site_visits",
+      "module": "operations",
+      "file": "20261105400100_officer_site_visits.sql",
+      "args": "p_from date, p_to date, p_site uuid default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_sla",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_from date, p_to date, p_site uuid default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_wo",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_from date, p_to date, p_site uuid",
+      "returns": "setof public.work_orders",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "analytics_work_orders",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_from date, p_to date, p_site uuid default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "assessment_admin_list",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "",
+      "returns": "table ( id uuid, title text, status text, pass_mark integer, time_limit_minutes integer, max_attempts integer, question_count integer, points_total numeric, submissions integer, pending_grading integer, avg_score numeric, updated_at timestamptz)",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_definition",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_assessment uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_duplicate",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_assessment uuid",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_expire_stale",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_finalize",
+      "module": "assessments",
+      "file": "20261106500100_course_final_assessment.sql",
+      "args": "p_submission uuid, p_grader uuid default null",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_form",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_assessment uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_get_result",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_submission uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_grade",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_submission uuid, p_grades jsonb",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_grade_answer",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_q public.assessment_questions, p_val jsonb, p_submission uuid",
+      "returns": "table (o_points numeric, o_manual boolean, o_clean jsonb)",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "assessment_my_list",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "",
+      "returns": "table ( id uuid, title text, description text, time_limit_minutes integer, max_attempts integer, question_count integer, points_total numeric, pass_mark integer, available_until timestamptz, attempts_used integer, best_score numeric, in_progress_id uuid, last_submission_id uuid, last_status text, passed boolean)",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_notify",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_employee uuid, p_title text, p_body text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_notify_graders",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_submission uuid",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_satisfied",
+      "module": "assessments",
+      "file": "20261106500100_course_final_assessment.sql",
+      "args": "p_assessment uuid, p_employee uuid",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "assessment_save_definition",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_assessment uuid, p_questions jsonb",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_save_draft",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_submission uuid, p_answers jsonb",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_staff",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "assessment_start",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_assessment uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "assessment_submit",
+      "module": "assessments",
+      "file": "20261106300100_assessments.sql",
+      "args": "p_submission uuid, p_answers jsonb",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "can_dispatch",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "can_grant_role",
+      "module": "core",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql",
+      "args": "p_role text",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "cancel_dispatch",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_dispatch uuid, p_reason text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "certify_duty_day",
+      "module": "workforce",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "p_date date, p_driver_id uuid default null",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "checkpoint_by_code",
+      "module": "operations",
+      "file": "20261105800100_checkpoint_links.sql",
+      "args": "p_token text",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "checkpoint_visit_complete",
+      "module": "operations",
+      "file": "20261105800100_checkpoint_links.sql",
+      "args": "p_visit uuid, p_outcome text, p_note text default null, p_photo_paths text[] default '{}', p_video_paths text[] default '{}', p_signature_path text default null",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "checkpoint_visit_start",
+      "module": "operations",
+      "file": "20261105800100_checkpoint_links.sql",
+      "args": "p_token text, p_latitude double precision default null, p_longitude double precision default null, p_accuracy_m double precision default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "complete_inspection",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql",
+      "args": "p_inspection_id uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "complete_patrol_session",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "p_session_id uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "complete_patrol_task",
+      "module": "operations",
+      "file": "20261105700100_checkpoint_default_evidence.sql",
+      "args": "p_session_id uuid, p_task_id uuid, p_outcome text, p_note text default null, p_reading text default null, p_photo_paths text[] default '{}', p_signature_path text default null, p_latitude double precision default null, p_longitude double precision default null, p_video_paths text[] default '{}'",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "create_company",
+      "module": "settings",
+      "file": "20261104500100_settings_companies_locations_themes.sql",
+      "args": "p_name text, p_timezone text default 'UTC'",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "current_employee_id",
+      "module": "workforce",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql",
+      "args": "",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "current_tenant_id",
+      "module": "core",
+      "file": "20261103000000_shared_identity_foundation.sql",
+      "args": "",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "dispatch_candidates",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_incident uuid",
+      "returns": "table ( officer_id uuid, full_name text, employee_code text, on_duty boolean, checked_in_at timestamptz, last_seen_at timestamptz, distance_m double precision, active_dispatches integer, has_login boolean )",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "dispatch_incident",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_incident uuid, p_officer uuid, p_instructions text default null, p_share_phone boolean default false",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "distance_m",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "lat1 double precision, lon1 double precision, lat2 double precision, lon2 double precision",
+      "returns": "double precision",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "employee_for_login",
+      "module": "workforce",
+      "file": "20261106200100_signup_creates_employee.sql",
+      "args": "p_user uuid, p_include_staff boolean default false",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "employee_patrols",
+      "module": "workforce",
+      "file": "20261106400100_auto_officer_records.sql",
+      "args": "e public.employees",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "end_trip",
+      "module": "operations",
+      "file": "20261105100200_fix_trip_gps_authorization.sql",
+      "args": "p_trip_id uuid, p_end_mileage numeric DEFAULT NULL::numeric, p_latitude double precision DEFAULT NULL::double precision, p_longitude double precision DEFAULT NULL::double precision",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "ensure_officer_record",
+      "module": "operations",
+      "file": "20261106400100_auto_officer_records.sql",
+      "args": "p_employee uuid",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "evaluate_my_tenant_facility",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "evaluate_my_tenant_fleet",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "evaluate_my_tenant_patrols",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "fill_shifts_from_defaults",
+      "module": "workforce",
+      "file": "20261110200100_roster_rules_checks.sql",
+      "args": "p_site_id uuid, p_from date, p_to date, p_template_id uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": false
+    },
+    {
+      "name": "fleet_cfg",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "p_tenant uuid",
+      "returns": "public.fleet_settings",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "fleet_hos_status",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "p_driver uuid, p_at timestamptz default now()",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "fleet_set_duty",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "p_driver uuid, p_status text, p_vehicle uuid, p_source text, p_location text default null, p_remarks text default null",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "generate_payroll_from_attendance",
+      "module": "workforce",
+      "file": "20261108000400_payroll_us_overtime.sql",
+      "args": "p_run_id uuid",
+      "returns": "int",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": false
+    },
+    {
+      "name": "has_internal_access",
+      "module": "core",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "has_permission",
+      "module": "core",
+      "file": "20261104500100_settings_companies_locations_themes.sql",
+      "args": "p_permission text",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "incident_position",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_incident uuid",
+      "returns": "table (latitude double precision, longitude double precision)",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "incident_status_label",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_status text",
+      "returns": "text",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "invoicing_aging",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql",
+      "args": "p_as_of date default current_date",
+      "returns": "table (client_id uuid, client_name text, not_due numeric, d1_30 numeric, d31_60 numeric, d61_90 numeric, d90_plus numeric, total numeric)",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "invoicing_can_manage",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "invoicing_can_view",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "invoicing_delete_draft",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql",
+      "args": "p_invoice uuid",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "invoicing_generate",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql",
+      "args": "p_contract uuid, p_from date, p_to date",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "invoicing_generate_core",
+      "module": "invoicing",
+      "file": "20261108000200_us_compliance_invoicing.sql",
+      "args": "p_contract uuid, p_from date, p_to date, p_auto boolean",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "invoicing_margin",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql",
+      "args": "p_from date, p_to date",
+      "returns": "table (site_id uuid, site_name text, billed numeric, labour_cost numeric, margin numeric, margin_pct numeric)",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "invoicing_notify_staff",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql",
+      "args": "p_tenant uuid, p_title text, p_body text, p_link text, p_severity text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "invoicing_portal_get",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql",
+      "args": "p_invoice uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "invoicing_portal_grant",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql",
+      "args": "p_client uuid, p_email text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "invoicing_portal_list",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql",
+      "args": "",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "invoicing_portal_revoke",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql",
+      "args": "p_access uuid",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "invoicing_record_payment",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql",
+      "args": "p_invoice uuid, p_amount numeric, p_paid_on date default current_date, p_method text default 'bank_transfer', p_reference text default null, p_notes text default null",
+      "returns": "public.invoices",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "invoicing_run_reminders",
+      "module": "invoicing",
+      "file": "20261107000200_invoicing_billables_reports_portal.sql",
+      "args": "p_today date default current_date",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "invoicing_run_scheduled",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql",
+      "args": "p_today date default current_date",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "invoicing_set_status",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql",
+      "args": "p_invoice uuid, p_status text, p_reason text default null",
+      "returns": "public.invoices",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "invoicing_summary",
+      "module": "invoicing",
+      "file": "20261107000100_automated_invoicing.sql",
+      "args": "",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "is_my_patrol_session",
+      "module": "operations",
+      "file": "20261105800100_checkpoint_links.sql",
+      "args": "p_session text, p_in_progress boolean",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "learning_assign_course",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql",
+      "args": "p_course uuid, p_employee_ids uuid[], p_due_date date default null",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "learning_complete_lesson",
+      "module": "learning",
+      "file": "20261106500100_course_final_assessment.sql",
+      "args": "p_enrollment uuid, p_lesson uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "learning_course_assessment",
+      "module": "learning",
+      "file": "20261106500100_course_final_assessment.sql",
+      "args": "p_enrollment uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "learning_enroll_self",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql",
+      "args": "p_course uuid",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "learning_evaluate_rules",
+      "module": "learning",
+      "file": "20261106500100_course_final_assessment.sql",
+      "args": "p_tenant uuid default null",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "learning_finalize_enrollment",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql",
+      "args": "p_enrollment uuid, p_score integer",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "learning_metric_matches",
+      "module": "learning",
+      "file": "20261106500100_course_final_assessment.sql",
+      "args": "p_tenant uuid, p_metric text, p_threshold integer, p_window integer",
+      "returns": "table (employee_id uuid, metric_value integer)",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "learning_notify",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql",
+      "args": "p_employee uuid, p_title text, p_body text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "learning_preview_rule",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql",
+      "args": "p_metric text, p_threshold integer, p_window_days integer, p_course uuid",
+      "returns": "table (employee_id uuid, full_name text, metric_value integer, already_enrolled boolean)",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "learning_run_rules_now",
+      "module": "learning",
+      "file": "20261106100100_learning_lms.sql",
+      "args": "",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "learning_try_complete",
+      "module": "learning",
+      "file": "20261106500100_course_final_assessment.sql",
+      "args": "p_enrollment uuid",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "log_incident_event",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_tenant uuid, p_incident uuid, p_type text, p_message text, p_dispatch uuid default null",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "log_incident_report",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_incident jsonb, p_reporter jsonb default '{}'",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "my_companies",
+      "module": "settings",
+      "file": "20261104500100_settings_companies_locations_themes.sql",
+      "args": "",
+      "returns": "table (id uuid, name text, logo_path text, is_current boolean, roles text[])",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "my_finalized_payroll_run_ids",
+      "module": "workforce",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql",
+      "args": "",
+      "returns": "setof uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "my_officer_setup",
+      "module": "operations",
+      "file": "20261106400100_auto_officer_records.sql",
+      "args": "",
+      "returns": "text",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "my_permissions",
+      "module": "core",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql",
+      "args": "",
+      "returns": "setof text",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "my_shifts",
+      "module": "workforce",
+      "file": "20261105600100_officer_shift_attendance.sql",
+      "args": "p_from date, p_to date",
+      "returns": "table ( shift_id uuid, shift_date date, starts_at timestamptz, ends_at timestamptz, timezone text, site_id uuid, site_name text, site_latitude double precision, site_longitude double precision, geofence_radius_m integer, notes text, attendance_id uuid, check_in timestamptz, check_out timestamptz, attendance_status text, minutes_late integer, flagged boolean, can_check_in boolean, can_check_out boolean )",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "my_sites",
+      "module": "operations",
+      "file": "20261105400100_officer_site_visits.sql",
+      "args": "",
+      "returns": "table ( site_id uuid, name text, code text, address text, latitude double precision, longitude double precision, geofence_radius_m integer,",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "my_tenant_hos_status",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "",
+      "returns": "setof jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "next_incident_number",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_tenant uuid, p_at timestamptz",
+      "returns": "text",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "notify_user",
+      "module": "notifications",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_tenant uuid, p_user uuid, p_type text, p_severity text, p_title text, p_body text, p_link text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "officer_last_location",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_officer uuid",
+      "returns": "table (latitude double precision, longitude double precision, seen_at timestamptz)",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "officer_name",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_officer uuid",
+      "returns": "text",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "operations_alert_category",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_source text, p_type text",
+      "returns": "text",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "operations_apply_odometer",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql",
+      "args": "p_vehicle uuid, p_value numeric",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_assert_driver_can_drive",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql",
+      "args": "p_driver uuid, p_on date",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_can_manage",
+      "module": "operations",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "operations_close_session",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "p_session_id uuid, p_final_status text",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_current_driver_id",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql",
+      "args": "",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "operations_current_officer_id",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "operations_distance_m",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "lat1 double precision, lon1 double precision, lat2 double precision, lon2 double precision",
+      "returns": "double precision",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "operations_evaluate_facility",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql",
+      "args": "p_tenant uuid default null",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_evaluate_fleet",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql",
+      "args": "p_tenant uuid default null",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_evaluate_fleet_suite",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "p_tenant uuid default null",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_evaluate_patrols",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "p_tenant uuid default null",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_evaluate_sla",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_tenant uuid default null",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_find_sla_id",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_tenant uuid, p_site uuid, p_priority text",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "operations_has_role",
+      "module": "operations",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql",
+      "args": "p_roles text[]",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "operations_notify",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_tenant uuid, p_source text, p_alert_id uuid, p_type text, p_severity text, p_title text, p_body text, p_link text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_purge_gps_locations",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql",
+      "args": "p_days integer default 90",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_purge_notifications",
+      "module": "operations",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_days integer default 90",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_purge_telemetry",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "p_days integer default 90",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_raise_alert",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "p_tenant uuid, p_type text, p_severity text, p_message text, p_dedupe text, p_site uuid default null, p_tour uuid default null, p_session uuid default null, p_checkpoint uuid default null, p_officer uuid default null, p_incident uuid default null",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_raise_facility_alert",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql",
+      "args": "p_tenant uuid, p_type text, p_severity text, p_message text, p_dedupe text, p_entity_type text default null, p_entity uuid default null, p_site uuid default null",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "operations_trip_gps_distance_km",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql",
+      "args": "p_trip uuid",
+      "returns": "numeric",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "publish_shifts",
+      "module": "workforce",
+      "file": "20261104100100_workforce_onboarding_attendance_scheduling.sql",
+      "args": "p_shift_ids uuid[]",
+      "returns": "int",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": false
+    },
+    {
+      "name": "record_checkpoint_scan",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "p_session_id uuid, p_token text, p_scanned_at timestamptz, p_latitude double precision default null, p_longitude double precision default null, p_accuracy_m double precision default null, p_device_info jsonb default null, p_client_scan_id text default null, p_is_offline boolean default false",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "record_gps_batch",
+      "module": "operations",
+      "file": "20261105100200_fix_trip_gps_authorization.sql",
+      "args": "p_vehicle_id uuid, p_points jsonb",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "record_stock_movement",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql",
+      "args": "p_item uuid, p_location uuid, p_type text, p_quantity numeric, p_reason text default null, p_reference text default null, p_work_order uuid default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "record_telemetry_batch",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "p_vehicle_id uuid, p_readings jsonb",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_add_applicant",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_candidate jsonb, p_opening uuid",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_anonymize_candidate",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_candidate uuid",
+      "returns": "text",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_apply",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_candidate uuid, p_opening uuid",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_can_manage",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "recruitment_can_money",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "recruitment_can_view",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "recruitment_eeo_recorded",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_application uuid",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "recruitment_eeo_summary",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_from date, p_to date",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "recruitment_find_candidate",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "p_email text, p_phone text",
+      "returns": "table (id uuid, full_name text, email text, phone text)",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "recruitment_hire",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "p_application uuid, p_employee_code text, p_start_date date default null",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_internal",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "recruitment_interview_status",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "p_interview uuid, p_status text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_move_stage",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_application uuid, p_stage text, p_note text default null, p_reason text default null",
+      "returns": "public.applications",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_notify_holders",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "p_tenant uuid, p_action text, p_title text, p_body text, p_link text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_notify_user",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "p_tenant uuid, p_user uuid, p_title text, p_body text, p_link text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_offer_status",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "p_offer uuid, p_action text, p_reason text default null",
+      "returns": "public.offers",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_opening_status",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "p_opening uuid, p_action text, p_reason text default null",
+      "returns": "public.job_openings",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_purge_old",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_months integer, p_dry_run boolean default true",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_record_eeo",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_application uuid, p_gender text, p_race text, p_veteran text, p_disability text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_report",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_from date, p_to date, p_opening uuid default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "recruitment_run_hourly",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "",
+      "returns": "integer",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_schedule_interview",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "p_application uuid, p_type text, p_at timestamptz, p_duration integer, p_location text, p_interviewers uuid[]",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_set_fcra",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_application uuid, p_authorization_on date, p_pre_adverse_on date, p_final_adverse_on date",
+      "returns": "public.applications",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_submit_scorecard",
+      "module": "recruitment",
+      "file": "20261108000300_us_compliance_recruitment.sql",
+      "args": "p_interview uuid, p_ratings jsonb, p_recommendation text, p_comments text",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "recruitment_summary",
+      "module": "recruitment",
+      "file": "20261108000100_recruitment_ats.sql",
+      "args": "",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "return_vehicle",
+      "module": "operations",
+      "file": "20261103400100_operations_fleet_gps.sql",
+      "args": "p_assignment_id uuid, p_mileage numeric, p_notes text default null",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "roster_check",
+      "module": "workforce",
+      "file": "20261110200100_roster_rules_checks.sql",
+      "args": "p_employee uuid, p_site uuid, p_post uuid, p_date date, p_start time, p_end time, p_shift_id uuid default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "roster_check_internal",
+      "module": "workforce",
+      "file": "20261110200100_roster_rules_checks.sql",
+      "args": "p_tenant uuid, p_employee uuid, p_site uuid, p_post uuid, p_date date, p_start time, p_end time, p_shift_id uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "roster_enforce",
+      "module": "workforce",
+      "file": "20261110200100_roster_rules_checks.sql",
+      "args": "p_shift uuid, p_employee uuid",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "roster_is_night",
+      "module": "workforce",
+      "file": "20261110200100_roster_rules_checks.sql",
+      "args": "p_start time, p_end time",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": true
+    },
+    {
+      "name": "roster_rules_for",
+      "module": "workforce",
+      "file": "20261110200100_roster_rules_checks.sql",
+      "args": "p_tenant uuid, p_site uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "rotate_checkpoint_qr",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "p_checkpoint_id uuid",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": false
+    },
+    {
+      "name": "save_shift",
+      "module": "workforce",
+      "file": "20261110200100_roster_rules_checks.sql",
+      "args": "p_shift_id uuid, p_site_id uuid, p_employee_id uuid, p_shift_date date, p_start_time time, p_end_time time, p_template_id uuid default null, p_status text default null, p_notes text default null, p_post_id uuid default null, p_override_reason text default null",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": false,
+      "readOnly": false
+    },
+    {
+      "name": "seed_license_types",
+      "module": "workforce",
+      "file": "20261104100100_workforce_onboarding_attendance_scheduling.sql",
+      "args": "p_tenant uuid",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "seed_themes",
+      "module": "settings",
+      "file": "20261104500100_settings_companies_locations_themes.sql",
+      "args": "p_tenant uuid",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "set_duty_status",
+      "module": "operations",
+      "file": "20261105100100_fleet_management_suite.sql",
+      "args": "p_status text, p_vehicle_id uuid default null, p_location text default null, p_remarks text default null, p_driver_id uuid default null",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "set_notification_preference",
+      "module": "notifications",
+      "file": "20261103600100_operations_sla_notifications_analytics.sql",
+      "args": "p_category text, p_in_app boolean",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "shift_check_in",
+      "module": "workforce",
+      "file": "20261105600100_officer_shift_attendance.sql",
+      "args": "p_shift uuid, p_latitude double precision default null, p_longitude double precision default null, p_accuracy_m double precision default null, p_bypass_reason text default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "shift_check_out",
+      "module": "workforce",
+      "file": "20261105600100_officer_shift_attendance.sql",
+      "args": "p_attendance uuid, p_latitude double precision default null, p_longitude double precision default null",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "signups_join_existing_company",
+      "module": "settings",
+      "file": "20261104700100_roles_screens_signup.sql",
+      "args": "",
+      "returns": "boolean",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "site_check_in",
+      "module": "operations",
+      "file": "20261105400100_officer_site_visits.sql",
+      "args": "p_token text, p_latitude double precision default null, p_longitude double precision default null, p_accuracy_m double precision default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "site_check_out",
+      "module": "operations",
+      "file": "20261105400100_officer_site_visits.sql",
+      "args": "p_visit uuid, p_notes text default null, p_latitude double precision default null, p_longitude double precision default null",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "site_map_overview",
+      "module": "operations",
+      "file": "20261105400100_officer_site_visits.sql",
+      "args": "",
+      "returns": "table ( site_id uuid, name text, address text, latitude double precision, longitude double precision, geofence_radius_m integer, officers_on_site jsonb, visits_today integer, flagged_today integer )",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "site_timezone",
+      "module": "settings",
+      "file": "20261104000100_shared_rbac_audit_timezones.sql",
+      "args": "p_site uuid",
+      "returns": "text",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "site_visit_attendance",
+      "module": "operations",
+      "file": "20261105400100_officer_site_visits.sql",
+      "args": "p_tenant uuid, p_employee uuid, p_site uuid, p_at timestamptz",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "start_patrol_session",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "p_tour_id uuid, p_device_started_at timestamptz default null, p_latitude double precision default null, p_longitude double precision default null",
+      "returns": "uuid",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "start_trip",
+      "module": "operations",
+      "file": "20261105100200_fix_trip_gps_authorization.sql",
+      "args": "p_trip_id uuid, p_start_mileage numeric DEFAULT NULL::numeric, p_latitude double precision DEFAULT NULL::double precision, p_longitude double precision DEFAULT NULL::double precision",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "switch_company",
+      "module": "settings",
+      "file": "20261104500100_settings_companies_locations_themes.sql",
+      "args": "p_tenant uuid",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "sync_checkpoint_default_task",
+      "module": "operations",
+      "file": "20261105700100_checkpoint_default_evidence.sql",
+      "args": "p_checkpoint uuid, p_route uuid default null",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "sync_offline_scans",
+      "module": "operations",
+      "file": "20261103300100_operations_guard_tours_incidents.sql",
+      "args": "p_scans jsonb",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "tour_schedule_options",
+      "module": "operations",
+      "file": "20261110100100_tour_schedule_help.sql",
+      "args": "p_route uuid",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    },
+    {
+      "name": "transfer_stock",
+      "module": "operations",
+      "file": "20261103500100_operations_vendors_assets_inventory.sql",
+      "args": "p_item uuid, p_from uuid, p_to uuid, p_quantity numeric, p_reason text default null",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "update_dispatch",
+      "module": "operations",
+      "file": "20261105300100_incident_dispatch.sql",
+      "args": "p_dispatch uuid, p_status text, p_actions text default null, p_report text default null, p_latitude double precision default null, p_longitude double precision default null",
+      "returns": "void",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "update_my_profile",
+      "module": "core",
+      "file": "20261105000100_profile_self_edit.sql",
+      "args": "p_full_name text, p_phone text, p_job_title text",
+      "returns": "public.profiles",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "work_orders_next_number",
+      "module": "operations",
+      "file": "20261103500200_operations_work_orders_inspections.sql",
+      "args": "p_tenant uuid",
+      "returns": "text",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": false
+    },
+    {
+      "name": "workspace_user_stats",
+      "module": "core",
+      "file": "20261104300100_dashboard_user_stats.sql",
+      "args": "",
+      "returns": "jsonb",
+      "trigger": false,
+      "securityDefiner": true,
+      "readOnly": true
+    }
+  ]
+}
